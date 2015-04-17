@@ -1,3 +1,5 @@
+_**This wiki will updated soon !**_
+
 ![](http://gagagu.contex-gmbh.de/site/images/vrstreamer/iTunes_960x640.png)
 With the VR-Streamerserver, the VR Streamer iOS App and corresponding vr glasses (e.g. Google Cradboard, Durovis Dive, Zeiss VR One, ect.) you are able to dive simply into virtual reality. The vr-streamer Server gives you the possibillity to stream the Image output from windows games (only in windowed mode) to your iphone. At the same time tracking data can be transferred from the iPhone via UDP network connection to a corresponding application (e.g. Opentack) to realize head tracking. The Software is trimmed to keep the Transmission delay as small as possible.
  
